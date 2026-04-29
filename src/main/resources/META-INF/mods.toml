@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="CullingGameBossForge"
+version="1.0.0"
+displayName="Culling Game Rewards Mod"
+authors="arthu"
+description='''
+Sistema de recompensas por dano em boss para evento estilo Jogo do Abate.
+'''
+
+[[dependencies.CullingGameBossForge]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.CullingGameBossForge]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

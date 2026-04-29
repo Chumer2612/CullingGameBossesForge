@@ -1,0 +1,23 @@
+check-interval-seconds: 3
+
+announce-top: true
+
+tiers:
+  top1:
+    min-rank: 1
+    max-rank: 1
+    commands:
+      - "give %player% minecraft:diamond 5"
+      - "give %player% minecraft:nether_star 1"
+
+  top2_3:
+    min-rank: 2
+    max-rank: 3
+    commands:
+      - "give %player% minecraft:diamond 3"
+
+  top4_5:
+    min-rank: 4
+    max-rank: 5
+    commands:
+      - "give %player% minecraft:golden_apple 2"
